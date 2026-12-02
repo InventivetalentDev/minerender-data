@@ -13,6 +13,7 @@
     "item-properties.json",
     "legacy-biomes.json",
     "legacy-blocks.json",
+    "legacy-items.json",
     "manifest.json",
     "potion-colors.json",
     "renames.json",

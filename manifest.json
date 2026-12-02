@@ -133,6 +133,15 @@
       },
       "sha256": "b06ec0a9c9c1792c69a6a8d4a345aeb6ae3e65ab048916fc01491d0b71976a76"
     },
+    "legacyItems": {
+      "bytes": 32027,
+      "file": "legacy-items.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "legacyItems"
+      },
+      "sha256": "3fc44809333b8ecce2ba7d0b5ebaceb253300a89bbec7f8ff09ccf05d346c4a4"
+    },
     "potionColors": {
       "bytes": 6774,
       "file": "potion-colors.json",
@@ -154,8 +163,8 @@
   },
   "extractor": {
     "repository": "InventivetalentDev/minecraft-extractors",
-    "revision": "b623e8ceebb85a4c454eb047bb298bc7a2dbc4a2",
-    "sha256": "0dfde57c6b210a9c5afef565ce2534ef5a8fde592e89548b21df9628fc0ab0ee"
+    "revision": "eaf0a48f5350c5bd106b1dfd8244af049ade51da",
+    "sha256": "9ed88208d25388ec6317c89d7375e9a3e88b62bd445b27b3fc8b575241147c38"
   },
   "minecraftVersion": "1.21.11",
   "schemaVersion": 1,
@@ -169,8 +178,8 @@
       "url": "https://piston-data.mojang.com/v1/objects/031a68bebf55d824f66d6573d8c752f0e1bf232a/client.txt"
     },
     "metadata": {
-      "sha1": "718cd84b4912691fe5de829aab6876a4b7f6c5c4",
-      "url": "https://piston-meta.mojang.com/v1/packages/718cd84b4912691fe5de829aab6876a4b7f6c5c4/1.21.11.json"
+      "sha1": "2988a8ff8246ef562daea6e39ab74a3f6c9b798e",
+      "url": "https://piston-meta.mojang.com/v1/packages/2988a8ff8246ef562daea6e39ab74a3f6c9b798e/1.21.11.json"
     },
     "remapper": {
       "sha1": "59bd788e0a1bd339256711dee40015a62cdf3cd2",
@@ -194,6 +203,8 @@
     "itemSamples": 7688,
     "legacyBiomeIds": 87,
     "legacyBiomeSamples": 91,
+    "legacyItemSamples": 1508,
+    "legacySpawnEggNativeSamples": 255,
     "persistentComponents": 18953,
     "potionColors": 46,
     "renameIds": 138,
