@@ -1,0 +1,205 @@
+{
+  "dataVersion": 4903,
+  "datasets": {
+    "blockAppearance": {
+      "bytes": 4365,
+      "file": "block-appearance.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "blockAppearance"
+      },
+      "sha256": "2f465167ff537142a1e5d8c09af3f3d9ed4ba4c7647f94452414b4e785f9ebae"
+    },
+    "blockCulling": {
+      "bytes": 3561,
+      "file": "block-culling.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "blockCulling"
+      },
+      "sha256": "831e68cd2623b9e227f0c3b673d8d69642d06799ba64336b9cb3f4402d8a24d5"
+    },
+    "blockLighting": {
+      "bytes": 525667,
+      "file": "block-lighting.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "blockLighting"
+      },
+      "sha256": "4fd7d00bfbbffd396e53598a971ed70e2c94cf544f043473a638e27da07d0480"
+    },
+    "blockStates": {
+      "bytes": 405480,
+      "file": "block-states.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "blockStates"
+      },
+      "sha256": "c2dfa8f0493fbb18449273bce9d9e833cf476e91d6c8eb606bd023caf7902376"
+    },
+    "blockTints": {
+      "bytes": 2105,
+      "file": "block-tints.json",
+      "provenance": {
+        "description": "MineRender preview tint rules and biome color sources. Constant colors apply without biome context; biome fields select grass, foliage, dry foliage, or water colors during world rendering. Rules are included only when the target block registry contains the block.",
+        "excludedAbsentBlocks": [
+          "minecraft:grass"
+        ],
+        "kind": "reviewed-preview-policy",
+        "source": "https://github.com/InventivetalentDev/MineRender/blob/a18a06eabc3332e40f919c20d7f60c54952cd4cf/packages/minerender/src/model/block/blockTints.json",
+        "sourceSha256": "6484f895042379498da054abdea2be555589d4a8c168252f69eb3378c48d76b7",
+        "targetVersion": "26.2"
+      },
+      "sha256": "48320b5964d3a01c972d844db5cf2f582e5b4fbc580e748552d6b361c1b3f6aa"
+    },
+    "dyes": {
+      "bytes": 1979,
+      "file": "dyes.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "dyes"
+      },
+      "sha256": "84da4d30848abb3a50c4a4d30df9e943480b3fac52f96e9656f43a53253eeaa9"
+    },
+    "fluidStates": {
+      "bytes": 776037,
+      "file": "fluid-states.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "fluidStates"
+      },
+      "sha256": "cfe2a4f499aadf33a492410827a3f52a3381dd2706ed1257741e39a8f4be7f42"
+    },
+    "fluids": {
+      "bytes": 598,
+      "file": "fluids.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "fluids"
+      },
+      "sha256": "315a6d76d0c62719693611909bcd75529f63fd5fa7173613abafbac30c567d93"
+    },
+    "itemDefaults": {
+      "bytes": 26633,
+      "file": "item-defaults.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "itemDefaults"
+      },
+      "sha256": "47b94df37a3083a5b51a80eebe3cdc196667a50d90df85542cf741c653fdd9bc"
+    },
+    "itemProperties": {
+      "bytes": 1432300,
+      "file": "item-properties.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "itemProperties"
+      },
+      "sha256": "03f6252d444e80cf70a6c6bfaacf7a4427d2458398e84320a38b08e58e74b4d3"
+    },
+    "legacyBiomes": {
+      "bytes": 3275,
+      "file": "legacy-biomes.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "legacyBiomes"
+      },
+      "sha256": "b76abcdea7a736957e2e4dae7840afb93dd6a8dea00653e8f1cfe68569662b42"
+    },
+    "legacyBlocks": {
+      "bytes": 110595,
+      "file": "legacy-blocks.json",
+      "provenance": {
+        "corrections": {
+          "139:0": {
+            "from": "minecraft:cobblestone_wall[east=false,south=false,north=false,west=false,up=false]",
+            "reason": "Modern wall sides use none, low, or tall. A disconnected legacy side maps to none.",
+            "to": "minecraft:cobblestone_wall[east=none,south=none,north=none,west=none,up=false]"
+          },
+          "139:1": {
+            "from": "minecraft:mossy_cobblestone_wall[east=false,south=false,north=false,west=false,up=false]",
+            "reason": "Modern wall sides use none, low, or tall. A disconnected legacy side maps to none.",
+            "to": "minecraft:mossy_cobblestone_wall[east=none,south=none,north=none,west=none,up=false]"
+          }
+        },
+        "description": "WorldEdit-derived mappings preserved from MineRender, including its block-name, cauldron, and suspended tripwire updates. This table describes numeric block IDs through Java 1.12.2; it is not a mapping between arbitrary modern versions.",
+        "kind": "reviewed-legacy-mapping",
+        "source": "https://github.com/InventivetalentDev/MineRender/blob/7721b8f96ce1f87bd39cc8a9f3b879394da92d74/packages/minerender/src/model/multiblock/legacyBlocks.json",
+        "sourceFormat": "numeric-block-id:metadata",
+        "sourceMaxMinecraftVersion": "1.12.2",
+        "sourceSha256": "1cd2511e19051ed199f6f2185cd3b95a5936bd1ae847baf714c7414690ac6d93",
+        "targetVersion": "26.2",
+        "upstream": "https://github.com/EngineHub/WorldEdit/blob/master/worldedit-core/src/main/resources/com/sk89q/worldedit/world/registry/legacy.json"
+      },
+      "sha256": "b06ec0a9c9c1792c69a6a8d4a345aeb6ae3e65ab048916fc01491d0b71976a76"
+    },
+    "legacyItems": {
+      "bytes": 32027,
+      "file": "legacy-items.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "legacyItems"
+      },
+      "sha256": "3fc44809333b8ecce2ba7d0b5ebaceb253300a89bbec7f8ff09ccf05d346c4a4"
+    },
+    "potionColors": {
+      "bytes": 6774,
+      "file": "potion-colors.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "potionColors"
+      },
+      "sha256": "547a2f3bc2d3d6e68193a87671bdd2e151829be5f69a25567e8dd2d094ed0455"
+    },
+    "renames": {
+      "bytes": 27129,
+      "file": "renames.json",
+      "provenance": {
+        "kind": "vanilla-runtime",
+        "registry": "renames"
+      },
+      "sha256": "035955494fa21523d5d4ea2dc61aec710608b80effd000637d65fbe62b706714"
+    }
+  },
+  "extractor": {
+    "repository": "InventivetalentDev/minecraft-extractors",
+    "revision": "eaf0a48f5350c5bd106b1dfd8244af049ade51da",
+    "sha256": "9ed88208d25388ec6317c89d7375e9a3e88b62bd445b27b3fc8b575241147c38"
+  },
+  "minecraftVersion": "26.2",
+  "schemaVersion": 1,
+  "source": {
+    "client": {
+      "sha1": "2dc72797acbc1b63fc16a11c4ac393605f453754",
+      "url": "https://piston-data.mojang.com/v1/objects/2dc72797acbc1b63fc16a11c4ac393605f453754/client.jar"
+    },
+    "metadata": {
+      "sha1": "3107c93afb7c2440bb451bb9e029330de2a548ee",
+      "url": "https://piston-meta.mojang.com/v1/packages/3107c93afb7c2440bb451bb9e029330de2a548ee/26.2.json"
+    }
+  },
+  "unavailable": {},
+  "validation": {
+    "appearanceStates": 32366,
+    "blockCullingBlocks": 1196,
+    "blockCullingFaces": 450720,
+    "blockCullingPairs": 37560,
+    "blockLayerChecks": 4,
+    "blockOffsetChecks": 194196,
+    "componentRoundTrips": 1537,
+    "effectMixtures": 240,
+    "fluidFaces": 2976,
+    "fluidSamples": 124,
+    "fluidStates": 32366,
+    "itemProperties": 1537,
+    "itemSamples": 7848,
+    "legacyBiomeIds": 87,
+    "legacyBiomeSamples": 91,
+    "legacyItemSamples": 1508,
+    "legacySpawnEggNativeSamples": 255,
+    "persistentComponents": 19356,
+    "potionColors": 46,
+    "renameIds": 138,
+    "renameSamples": 283
+  }
+}
